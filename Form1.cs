@@ -176,6 +176,7 @@ public partial class MainForm : Form
         }
 
         plot.Plot.Add.Scatter(xs, ys);
+        plot.Plot.Add.ScatterPoints(x, y, ScottPlot.Color.FromColor(System.Drawing.Color.Red)).MarkerSize *= 2.0f;
         plot.Plot.Title($"Полином степени {n}, составленный по {m} точкам");
         RenderImage(coeff);
         plot.Refresh();
